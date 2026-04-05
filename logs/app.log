@@ -1,0 +1,34 @@
+2026-04-03 19:23:19,959 - INFO - Data loaded successfully.
+2026-04-03 19:23:19,976 - INFO - Missing values handled.
+2026-04-03 19:23:19,984 - INFO - Encoding completed.
+2026-04-03 19:23:19,990 - INFO - Data split and scaled.
+2026-04-03 19:23:20,130 - INFO - Model trained successfully. Accuracy: 0.7723577235772358
+2026-04-03 19:23:20,135 - INFO - Model saved successfully.
+2026-04-04 14:21:37,237:INFO:Data loaded successfully.
+2026-04-04 14:21:37,269:INFO:Preprocessing completed.
+2026-04-04 14:21:37,290:INFO:LR Accuracy: 0.8373983739837398
+2026-04-04 14:21:37,290:INFO:DT Accuracy: 0.6991869918699187
+2026-04-04 14:21:37,418:INFO:RF Accuracy: 0.7804878048780488
+2026-04-04 14:21:37,434:INFO:Models saved successfully.
+2026-04-04 14:21:37,434:INFO:Pipeline completed successfully.
+2026-04-04 15:07:26,247:INFO:Data loaded successfully.
+2026-04-04 15:07:26,255:INFO:Preprocessing completed.
+2026-04-04 15:07:26,269:INFO:LR Accuracy: 0.7886178861788617
+2026-04-04 15:07:26,273:INFO:DT Accuracy: 0.7154471544715447
+2026-04-04 15:07:26,402:INFO:RF Accuracy: 0.7317073170731707
+2026-04-04 15:07:26,402:INFO:Models saved successfully.
+2026-04-04 15:07:26,402:INFO:Pipeline completed successfully.
+2026-04-04 15:56:30,028:INFO:Data loaded successfully.
+2026-04-04 15:56:30,043:INFO:Preprocessing completed.
+2026-04-04 15:56:30,067:INFO:LR Accuracy: 0.8455284552845529
+2026-04-04 15:56:30,070:INFO:DT Accuracy: 0.7560975609756098
+2026-04-04 15:56:30,193:INFO:RF Accuracy: 0.8211382113821138
+2026-04-04 15:56:30,209:INFO:Models saved successfully.
+2026-04-04 15:56:30,209:INFO:Pipeline completed successfully.
+2026-04-04 22:24:44,505:INFO:Data loaded successfully.
+2026-04-04 22:24:44,515:INFO:Preprocessing completed.
+2026-04-04 22:24:44,527:INFO:LR Accuracy: 0.7886178861788617
+2026-04-04 22:24:44,527:INFO:DT Accuracy: 0.7073170731707317
+2026-04-04 22:24:44,667:INFO:RF Accuracy: 0.7642276422764228
+2026-04-04 22:24:44,682:INFO:Models saved successfully.
+2026-04-04 22:24:44,682:INFO:Pipeline completed successfully.
